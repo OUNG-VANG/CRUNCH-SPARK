@@ -25,4 +25,4 @@ venv/
 *.log
 
 # Captures temporaires
-screenshots/*.tmp
+screenshots/*.tmpdata/spark-events/
