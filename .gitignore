@@ -1,0 +1,28 @@
+# Données volumineuses
+data/raw/
+data/out/*
+!data/out/runs.csv
+
+# Événements Spark
+spark/events/*
+!spark/events/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Captures temporaires
+screenshots/*.tmp
